@@ -119,7 +119,7 @@ Listed technologies are grounded in the public profile and project READMEs revie
 
 ## 07 — GitHub activity
 
-Profile snapshot, **14 December 2026**: **12 public repositories** and **17 contributions in the last year**. Browse the [live repository list](https://github.com/gospelrohith?tab=repositories) or [profile contribution calendar](https://github.com/gospelrohith) for current values.
+Profile snapshot, **14 December 2026**: **12 public repositories**. GitHub’s native contribution calendar below this README shows live activity. Browse the [repository list](https://github.com/gospelrohith?tab=repositories) for current projects.
 
 ## 08 — Currently exploring
 
