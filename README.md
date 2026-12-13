@@ -6,7 +6,7 @@
 
 ## 02 — About me
 
-I’m **Gospel Rohith**, a multidisciplinary developer building interactive games, Python applications, web experiences, and data tools. My public projects include Unity gameplay, Streamlit workflows, a mobile WebAR experience, an image investigation dashboard, and an interactive Excel analysis.
+I’m **Gospel Rohith**, a multidisciplinary developer building interactive games, Python applications, web experiences, and data tools. My public projects include Unity gameplay, Streamlit workflows, a mobile WebAR experience, and an interactive Excel analysis.
 
 I’m interested in how software can make systems feel interactive and useful—from a puzzle in a game world to an interface that helps people explore information.
 
@@ -50,12 +50,6 @@ A Python and Streamlit application for food workflows, including pantry tools, r
 [![Everframe WebAR — mobile camera and living-photo experience](assets/projects/everframe.svg)](https://github.com/gospelrohith/everframe-webar)
 
 A mobile WebAR living-photo platform connecting a printed image target to a bounded video experience. Its README documents image tracking, camera permission and recovery states, a Fastify/PostgreSQL API, QR creation, and media processing. **Stack:** TypeScript · Vite · MindAR · Three.js · Fastify · PostgreSQL · **Status:** Public repository; setup and deployment conditions are documented.
-
-### Bayagrama
-
-[![Bayagrama — responsive image investigation dashboard](assets/projects/bayagrama.svg)](https://github.com/gospelrohith/bayagrama)
-
-A responsive image-authenticity investigation workspace. The current public slice documents image intake, local preview, evidence readout, activity feedback, and reduced-motion support; the README describes it as client-only. **Stack:** React · Vite · **Status:** Public repository; the README identifies this as the first client-side increment.
 
 ### News Pulse Dashboard
 
@@ -115,7 +109,7 @@ Listed technologies are grounded in the public profile and project READMEs revie
 | Programming | Python · TypeScript · JavaScript | — |
 | AI & machine learning | No public model repository verified | AI · computer vision · machine learning |
 | Data analytics | Excel · category and date analysis · SQL in a documented project API | Further analytics methods |
-| Tools & systems | Streamlit · SQLite · Vite · React · MindAR · Three.js · Fastify · PostgreSQL | — |
+| Tools & systems | Streamlit · SQLite · Vite · MindAR · Three.js · Fastify · PostgreSQL | — |
 
 ## 07 — GitHub activity
 
