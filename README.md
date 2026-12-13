@@ -1,24 +1,24 @@
 # Hi, I'm Rohith 👋
 
-### Python developer building practical apps
+### Game Developer · Python Developer · Data Analyst
 
-I enjoy turning ideas into useful software. My current featured project is **Food Companion**, a Streamlit app for pantry tracking, recipe suggestions, and food image detection.
+I build projects across game development, Python applications, web experiences, and data analysis. My portfolio includes Unity games, a Streamlit food app, a WebAR platform, and an interactive news dashboard.
 
-## Featured project
+## Featured projects
 
-### [Food Companion](https://github.com/gospelrohith/food-companion)
+| Project | What it is | Stack |
+|---|---|---|
+| [Constellation Puzzle](https://github.com/gospelrohith/constellation-puzzle) | A constellation-reconstruction puzzle game | Unity · C# |
+| [FreshConnect](https://github.com/gospelrohith/freshconnect) | Food, pantry, recipe, chat, and marketplace workflows | Python · Streamlit · SQLite |
+| [Everframe](https://github.com/gospelrohith/everframe-webar) | A WebAR living-photo experience | TypeScript · MindAR · Three.js · Fastify |
+| [Bayagrama](https://github.com/gospelrohith/bayagrama) | An image-authenticity investigation dashboard | React · Vite |
+| [News Pulse Dashboard](https://github.com/gospelrohith/news-pulse-dashboard) | An interactive analysis of news by category and time | Excel · Data analysis |
+| [Snake Game](https://github.com/gospelrohith/snake-game-unity) | A Unity 2D game project | Unity · C# |
 
-A Python application that brings pantry and ingredient tracking together with recipe suggestions. It also includes YOLO-based food image detection.
+## Technologies in my projects
 
-**Technologies used:** Python · Streamlit · SQLite · YOLO
-
-## What I'm building with
-
-- Python application development
-- Streamlit interfaces
-- SQLite-backed features
-- YOLO-based image detection experiments
+`C#` · `Unity` · `Python` · `Streamlit` · `SQLite` · `TypeScript` · `React` · `Three.js` · `Excel`
 
 ## More on GitHub
 
-Browse my [public repositories](https://github.com/gospelrohith?tab=repositories).
+My earlier FreshConnect snapshot is available as [Food Companion](https://github.com/gospelrohith/food-companion). Browse all [public repositories](https://github.com/gospelrohith?tab=repositories).
