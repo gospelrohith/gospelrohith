@@ -126,3 +126,25 @@ AI and computer vision, alongside interactive software and data analysis. These 
 ---
 
 *Project Nexus · Built from verified work, clearly labelled interests, and ideas for what could come next.*
+
+
+## 10 — Live GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gospelrohith&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Live GitHub statistics for gospelrohith" height=165 />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gospelrohith&layout=donut&hide_border=true&theme=tokyonight" alt="Top languages detected across gospelrohith’s public repositories" height=165 />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gospelrohith&theme=tokyonight&hide_border=true" alt="Contribution streak reported for gospelrohith" />
+</p>
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving through Gospel Rohith’s GitHub contribution grid" src="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<sub>Language charts reflect repository contents, not a skill ranking. Activity cards are third-party live services and can occasionally be unavailable; GitHub’s native contribution calendar remains available on the profile.</sub>
