@@ -1,150 +1,96 @@
-![Project Nexus: a luminous isometric engineering gate surrounded by orbital paths](assets/hero/nexus-gate.svg)
+<!-- Gospel Rohith J | Red & Black Developer Identity -->
+<p align="center">
+  <img src="assets/gospel-rohith-v12.gif" alt="Gospel Rohith J in an animated red and black hero, cycling through English, Tamil, Hindi, and Japanese" width="100%" />
+</p>
 
-**GAME DEVELOPER · PYTHON DEVELOPER · AI/ML ENTHUSIAST · DATA ANALYTICS**
+<h1 align="center">Gospel Rohith J</h1>
+<p align="center"><strong>GAME DEVELOPER &nbsp;|&nbsp; AI DEVELOPER &nbsp;|&nbsp; RESEARCHER</strong></p>
+<p align="center"><a href="https://github.com/gospelrohith">GitHub · @gospelrohith</a></p>
 
-[Projects](#04--featured-projects) · [The Next 20](#05--the-next-20) · [Technology](#06--technology-matrix) · [GitHub activity](#07--github-activity)
+## Professional Introduction
 
-## 02 — About me
+I build interactive game experiences and practical software, and I’m developing my work in AI and applied research. My public repositories show Unity and C# gameplay, Python applications, a mobile WebAR project, and an interactive data workbook.
 
-I’m **Gospel Rohith**, a multidisciplinary developer building interactive games, Python applications, web experiences, and data tools. My public projects include Unity gameplay, Streamlit workflows, a mobile WebAR experience, and an interactive Excel analysis.
+## About Me
 
-I’m interested in how software can make systems feel interactive and useful—from a puzzle in a game world to an interface that helps people explore information.
+I’m Gospel Rohith J. I enjoy shaping ideas into clear, usable experiences, from game mechanics to tools that help people explore information. My current public work includes **FreshConnect**, **Constellation Puzzle**, **Everframe WebAR**, **News Pulse Dashboard**, and **Snake Game**.
 
-> **Beyond Code. Beyond Imagination.**  
-> Engineering Ideas Into Interactive Reality.
+## Technical Skills
 
-## 03 — What I build
+**Languages and application development**  
+![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=ff4655) ![C Sharp](https://img.shields.io/badge/C%23-181818?style=for-the-badge&logo=csharp&logoColor=ff4655) ![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=ff4655) ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=ff4655)
 
-![World 01: isometric game systems environment](assets/worlds/game-systems.svg)
+**Frameworks and data**  
+![Streamlit](https://img.shields.io/badge/Streamlit-181818?style=for-the-badge&logo=streamlit&logoColor=ff4655) ![Fastify](https://img.shields.io/badge/Fastify-181818?style=for-the-badge&logo=fastify&logoColor=ff4655) ![Vite](https://img.shields.io/badge/Vite-181818?style=for-the-badge&logo=vite&logoColor=ff4655) ![SQLite](https://img.shields.io/badge/SQLite-181818?style=for-the-badge&logo=sqlite&logoColor=ff4655) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=for-the-badge&logo=postgresql&logoColor=ff4655) ![Three.js](https://img.shields.io/badge/Three.js-181818?style=for-the-badge&logo=threedotjs&logoColor=ff4655) ![MindAR](https://img.shields.io/badge/MindAR-181818?style=for-the-badge&logoColor=ff4655)
 
-**01 · Game development** — Unity and C# are present in my public [Constellation Puzzle](https://github.com/gospelrohith/constellation-puzzle) and [Snake Game](https://github.com/gospelrohith/snake-game-unity) repositories. The puzzle README documents dial rotation, puzzle solutions, and an editor QA pass. Unreal Engine and C++ are not represented in the repositories reviewed.
+**Game development and tools**  
+![Unity](https://img.shields.io/badge/Unity-181818?style=for-the-badge&logo=unity&logoColor=ff4655) ![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=ff4655) ![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=ff4655) ![Excel](https://img.shields.io/badge/Excel-181818?style=for-the-badge&logo=microsoftexcel&logoColor=ff4655)
 
-![World 02: a neural network illustration with connected computation nodes](assets/worlds/neural-lab.svg)
+The badges above reflect technologies represented in public repositories. Unreal Engine, C++, PyTorch, YOLO, and machine learning/computer vision are interests I’m exploring; I have not verified public project evidence for them in the repositories reviewed.
 
-**02 · Artificial intelligence** — I’m exploring AI and computer vision. I have not yet verified a public machine-learning or computer-vision implementation in the repositories reviewed, so this is presented as an interest rather than a demonstrated project skill.
+## Game Development
 
-![World 03: modular isometric software architecture core](assets/worlds/software-core.svg)
+Unity and C# are present in [Constellation Puzzle](https://github.com/gospelrohith/constellation-puzzle) and [Snake Game](https://github.com/gospelrohith/snake-game-unity). The puzzle project documents dial rotation, valid solutions, a success sequence, reset controls, and an editor QA command.
 
-**03 · Python and software engineering** — Python, Streamlit, and SQLite appear in [FreshConnect](https://github.com/gospelrohith/freshconnect). My [Everframe WebAR](https://github.com/gospelrohith/everframe-webar) repository documents a TypeScript/Vite client and a Fastify/PostgreSQL API, including sessions, CSRF checks, rate limits, and parameterized SQL.
+## AI & Machine Learning
 
-![World 04: chart and data signal visualization](assets/worlds/data-dimension.svg)
+AI development and research are part of my professional direction. I’m exploring machine learning and computer vision; I have not yet verified a public model implementation in my repositories, so I’m not presenting those as completed project work.
 
-**04 · Data analytics** — [News Pulse Dashboard](https://github.com/gospelrohith/news-pulse-dashboard) includes an interactive Excel workbook for exploring news by category, year, and month. I’m interested in turning data into clear, useful views.
-
-## 04 — Featured projects
+## Featured Projects
 
 ### Constellation Puzzle
-
 [![Constellation Puzzle — Unity constellation reconstruction game](assets/projects/constellation-puzzle.svg)](https://github.com/gospelrohith/constellation-puzzle)
 
-A Unity constellation-reconstruction puzzle. The public README describes date calibration, 45° dial controls, three valid solutions, a success sequence, reset controls, and an editor QA command. **Stack:** Unity 6 · C# · **Status:** Public repository; README documents an editor QA pass.
+A Unity constellation-reconstruction puzzle with date calibration, 45° dial controls, three valid solutions, a success sequence, reset controls, and an editor QA command. **Stack:** Unity 6 · C#.
 
 ### FreshConnect
-
 [![FreshConnect — Python food workflows application](assets/projects/freshconnect.svg)](https://github.com/gospelrohith/freshconnect)
 
-A Python and Streamlit application for food workflows, including pantry tools, recipe discovery, chat, kitchen features, and marketplace flows. **Stack:** Python · Streamlit · SQLite · **Status:** Public repository; local setup is documented.
+A Python and Streamlit application for food workflows, including pantry tools, recipe discovery, chat, kitchen features, and marketplace flows. **Stack:** Python · Streamlit · SQLite.
 
 ### Everframe WebAR
-
 [![Everframe WebAR — mobile camera and living-photo experience](assets/projects/everframe.svg)](https://github.com/gospelrohith/everframe-webar)
 
-A mobile WebAR living-photo platform connecting a printed image target to a bounded video experience. Its README documents image tracking, camera permission and recovery states, a Fastify/PostgreSQL API, QR creation, and media processing. **Stack:** TypeScript · Vite · MindAR · Three.js · Fastify · PostgreSQL · **Status:** Public repository; setup and deployment conditions are documented.
+A mobile WebAR experience connecting printed image targets to video. Its repository documents image tracking and camera recovery states, QR creation, media processing, and a Fastify/PostgreSQL API. **Stack:** TypeScript · Vite · MindAR · Three.js · Fastify · PostgreSQL.
 
 ### News Pulse Dashboard
-
 [![News Pulse Dashboard — interactive news analysis workbook](assets/projects/news-pulse.svg)](https://github.com/gospelrohith/news-pulse-dashboard)
 
-An interactive Excel workbook for news category and date analysis, accompanied by preview images and workbook-generation source. **Stack:** Excel · JavaScript workbook generator · **Status:** Public repository with the workbook and preview images.
+An interactive Excel workbook for exploring news by category, year, and month, with preview images and workbook-generation source. **Stack:** Excel · JavaScript.
 
 ### Snake Game
-
 [![Snake Game — Unity 2D starter game](assets/projects/snake-game.svg)](https://github.com/gospelrohith/snake-game-unity)
 
-A Unity 2D starter project with a snake gameplay script and sample scene. **Stack:** Unity 6 · C# · **Status:** Public starter project.
+A Unity 2D starter project with a snake gameplay script and sample scene. **Stack:** Unity 6 · C#.
 
-## 05 — The Next 20 · Upcoming project concepts
+## Currently Learning
 
-Future-facing ideas only. **Every item below is a concept being explored; none is represented as complete or in progress.**
+I’m exploring AI and computer vision alongside interactive software and data analysis. Unreal Engine, C++, PyTorch, YOLO, machine learning, and deep learning are learning interests; the featured projects above distinguish verified public work from those interests.
 
-**Game development**
+## GitHub Statistics
 
-01. **Aether** — Procedural World Generator · `CONCEPT / EXPLORING`  
-02. **Sentinel** — Intelligent Enemy AI · `CONCEPT / EXPLORING`  
-03. **Impact** — Combat Mechanics Lab · `CONCEPT / EXPLORING`  
-04. **Orbit** — Physics Puzzle Framework · `CONCEPT / EXPLORING`  
-05. **Echo** — Adaptive NPC Intelligence · `CONCEPT / EXPLORING`
+<p align="center"><img src="https://github-stats-extended.vercel.app/api?username=gospelrohith&show_icons=true&hide_border=true&theme=tokyonight&bg_color=050506&title_color=ff4655&icon_color=ff4655&text_color=f4f1f1" alt="Live GitHub statistics for gospelrohith" width="100%" /></p>
+<p align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gospelrohith&layout=donut&hide_border=true&theme=tokyonight&bg_color=050506&title_color=ff4655&text_color=f4f1f1" alt="Most-used languages detected in gospelrohith’s public repositories" width="100%" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=gospelrohith&theme=tokyonight&hide_border=true&background=050506&ring=ff4655&fire=ff4655&currStreakLabel=ff4655" alt="Contribution streak reported for gospelrohith" width="100%" /></p>
 
-**Artificial intelligence**
+Language charts describe repository composition, not skill level. The statistics are live third-party images and may be unavailable; GitHub’s own contribution calendar remains available as a fallback.
 
-06. **Lens** — Visual Intelligence Engine · `CONCEPT / EXPLORING`  
-07. **Gesture** — Vision-Controlled Interaction · `CONCEPT / EXPLORING`  
-08. **Atlas** — Personal Knowledge Intelligence · `CONCEPT / EXPLORING`  
-09. **Pulse** — Voice Intelligence Companion · `CONCEPT / EXPLORING`  
-10. **Forge** — Intelligent Asset Organizer · `CONCEPT / EXPLORING`
-
-**Python engineering**
-
-11. **Pipeline** — Automated Asset Pipeline · `CONCEPT / EXPLORING`  
-12. **Nexus API** — Backend Operations Hub · `CONCEPT / EXPLORING`  
-13. **Dataset Doctor** — Dataset Quality Inspector · `CONCEPT / EXPLORING`  
-14. **Vault** — Local Data Integrity System · `CONCEPT / EXPLORING`
-
-**Data analytics**
-
-15. **Player Signal** — Game Telemetry Explorer · `CONCEPT / EXPLORING`  
-16. **Retain** — Player Retention Intelligence · `CONCEPT / EXPLORING`  
-17. **Experiment** — A/B Testing Workbench · `CONCEPT / EXPLORING`  
-18. **Review Radar** — Game Review Intelligence · `CONCEPT / EXPLORING`  
-19. **Framewise** — Performance Analytics Lab · `CONCEPT / EXPLORING`  
-20. **Market Map** — Gaming Market Intelligence · `CONCEPT / EXPLORING`
-
-## 06 — Technology matrix
-
-Listed technologies are grounded in the public profile and project READMEs reviewed. **“Exploring” marks interests, not a claim of production experience.**
-
-| Area | Publicly represented work | Exploring |
-|---|---|---|
-| Game development | Unity 6 · C# | Unreal Engine · C++ |
-| Programming | Python · TypeScript · JavaScript | — |
-| AI & machine learning | No public model repository verified | AI · computer vision · machine learning |
-| Data analytics | Excel · category and date analysis · SQL in a documented project API | Further analytics methods |
-| Tools & systems | Streamlit · SQLite · Vite · MindAR · Three.js · Fastify · PostgreSQL | — |
-
-## 07 — GitHub activity
-
-Profile snapshot, **14 December 2026**: **12 public repositories**. GitHub’s native contribution calendar below this README shows live activity. Browse the [repository list](https://github.com/gospelrohith?tab=repositories) for current projects.
-
-## 08 — Currently exploring
-
-AI and computer vision, alongside interactive software and data analysis. These are learning interests; the project section above distinguishes them from work already visible in public repositories.
-
-## 09 — Connect
-
-[GitHub · @gospelrohith](https://github.com/gospelrohith)
-
----
-
-*Project Nexus · Built from verified work, clearly labelled interests, and ideas for what could come next.*
-
-
-## 10 — Live GitHub activity
+## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gospelrohith&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Live GitHub statistics for gospelrohith" height=165 />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gospelrohith&layout=donut&hide_border=true&theme=tokyonight" alt="Top languages detected across gospelrohith’s public repositories" height=165 />
+  <a href="https://github.com/gospelrohith"><img src="https://ghchart.rshah.org/ff4655/gospelrohith" alt="GitHub contribution activity for gospelrohith" width="100%" /></a>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gospelrohith&theme=tokyonight&hide_border=true" alt="Contribution streak reported for gospelrohith" />
-</p>
-
-### Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake moving through Gospel Rohith’s GitHub contribution grid" src="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="Animated snake moving through Gospel Rohith J’s GitHub contribution grid" src="https://raw.githubusercontent.com/gospelrohith/gospelrohith/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
-<sub>Language charts reflect repository contents, not a skill ranking. Activity cards are third-party live services and can occasionally be unavailable; GitHub’s native contribution calendar remains available on the profile.</sub>
+## Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-gospelrohith-181818?style=for-the-badge&logo=github&logoColor=ff4655)](https://github.com/gospelrohith)
+
+---
+
+<p align="center"><sub>Gospel Rohith J · Game Developer · AI Developer · Researcher</sub></p>
